@@ -1,8 +1,6 @@
 python-dotenv
 flask
-sqlite3
-request
-dotenv
+requests
 langchain
 langchain-groq
 huggingface-hub

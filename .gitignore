@@ -1,6 +1,9 @@
 .env
 app2.py
 __pycache__
+.vscode/
+trackingdb.db
 vectorstore/db_faiss/index.faiss
 vectorstore/db_faiss/index.pkl
+vectorstore/db_faiss/index.pkl.sig
 CodeBuddy 2.0.pdf
